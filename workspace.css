@@ -1,0 +1,269 @@
+#gate,
+.signedout header,
+.signedout aside,
+.signedout main {
+  display: none;
+}
+.signedout #gate {
+  display: grid;
+  grid-template-columns: 48% 52%;
+  min-height: 100svh;
+  background: #10191b;
+}
+.entry {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 34px clamp(26px, 5vw, 100px);
+  gap: 32px;
+}
+.brand {
+  display: flex;
+  align-items: center;
+  font-weight: 680;
+  letter-spacing: -0.9px;
+  font-size: 23px;
+  gap: 10px;
+}
+#access {
+  width: min(100%, 390px);
+  margin: auto;
+}
+#access h1 {
+  font-size: clamp(32px, 3vw, 46px);
+  font-weight: 570;
+  letter-spacing: -1.6px;
+  margin: 0;
+}
+#access p,
+.empty p,
+#form p {
+  color: #a9b8bc;
+}
+#access p {
+  margin: 10px 0 28px;
+  font-size: 15px;
+}
+#access label {
+  font-weight: 510;
+  font-size: 14px;
+  color: #dae5e4;
+}
+#access input,
+#access select,
+#access .demo {
+  background: #152225;
+  border: 1px solid #36474a;
+  padding: 13px;
+  border-radius: 6px;
+  font-size: 15px;
+}
+#access input:focus,
+#access select:focus {
+  outline: 2px solid #78dec2;
+}
+#access .options {
+  justify-content: space-between;
+  gap: 5px;
+  font-size: 13px;
+  margin-top: 14px;
+}
+#access .options label {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  margin: 0;
+}
+#access input[type="checkbox"] {
+  width: 15px;
+  height: 15px;
+  margin: 0;
+  accent-color: #66e1bb;
+}
+#access a {
+  color: #82eccd;
+  text-decoration: none;
+}
+#access a:hover {
+  text-decoration: underline;
+}
+#access .switch {
+  text-align: center;
+  margin: 18px 0;
+  font-size: 14px;
+}
+#access button {
+  border-radius: 6px;
+  font-size: 15px;
+  padding: 13px;
+}
+#access .demo {
+  margin-top: 6px;
+  background: none;
+}
+#error,
+#message {
+  color: #ffad95;
+  margin-top: 12px;
+}
+#error:empty {
+  display: none;
+}
+.poster {
+  margin: 16px 16px 16px 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+  background: #123942 url("/static/ridge.svg") center/cover;
+}
+.caption {
+  position: absolute;
+  bottom: 7%;
+  left: 9%;
+  right: 6%;
+  color: #f6ecda;
+}
+.caption div {
+  font: 12px monospace;
+  letter-spacing: 2px;
+  color: #c2d6c8;
+}
+.caption h2 {
+  font:
+    normal clamp(44px, 4.5vw, 82px)/1.02 Georgia,
+    serif;
+  letter-spacing: -2px;
+  margin-top: 18px;
+}
+.caption p {
+  font-size: 16px;
+  color: #ccd8d2;
+}
+code {
+  display: block;
+  background: #091419;
+  user-select: all;
+  padding: 16px;
+  margin: 12px 0;
+  color: #86eccd;
+  border-radius: 5px;
+}
+#filter {
+  font-size: 13px;
+  padding: 8px 10px;
+  margin-top: 6px;
+}
+#team {
+  margin: 0 0 12px;
+  font-size: 13px;
+}
+.empty {
+  margin: 14vh auto;
+  width: min(480px, 100%);
+}
+.empty .row {
+  margin-top: 24px;
+  flex-wrap: wrap;
+}
+.member {
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+.member button {
+  font-size: 12px;
+}
+summary {
+  cursor: pointer;
+}
+details {
+  margin-top: 20px;
+  padding: 14px 0;
+  border-block: 1px solid var(--line);
+}
+.inboxrow {
+  align-items: start;
+  flex-direction: column;
+  text-align: left;
+  gap: 4px;
+  margin-top: 10px;
+}
+.tabs .export {
+  margin-left: auto;
+  color: #75dec3;
+}
+button:disabled {
+  opacity: 0.55;
+  cursor: wait;
+}
+@media (max-width: 960px) {
+  .entry {
+    padding: 30px;
+  }
+  .signedout #gate {
+    grid-template-columns: 53% 47%;
+  }
+  .caption p {
+    font-size: 14px;
+  }
+}
+@media (max-width: 760px) {
+  .signedout #gate {
+    display: block;
+  }
+  .poster {
+    display: none;
+  }
+  .entry {
+    min-height: 100svh;
+    padding: 26px;
+  }
+  .brand {
+    font-size: 20px;
+  }
+  .entry:before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 42%;
+    height: 90px;
+    background: url("/static/ridge.svg") 50% 30% / cover;
+    mask-image: linear-gradient(to left, black, transparent);
+    border-radius: 0 0 0 100%;
+  }
+  .tabs {
+    flex-wrap: wrap;
+  }
+  .tabs .export {
+    margin-left: 0;
+  }
+  #inbox {
+    font-size: 12px;
+    padding: 6px;
+  }
+  #identity {
+    padding: 0;
+  }
+  header strong {
+    font-size: 17px;
+    gap: 4px;
+  }
+  header {
+    padding: 0 9px;
+  }
+  .tabs button {
+    font-size: 11px;
+  }
+}
+@media (max-width: 380px) {
+  #sync {
+    display: none;
+  }
+  .entry {
+    padding: 20px;
+  }
+  #access .options {
+    flex-wrap: wrap;
+  }
+}
