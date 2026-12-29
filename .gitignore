@@ -1,0 +1,7 @@
+*.db*
+__pycache__/
+.env
+.venv/
+frames/
+*.mp4
+data/

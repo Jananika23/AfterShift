@@ -1,0 +1,116 @@
+1
+00:00:00,000 --> 00:00:03,800
+Imagine checkout slows down just as your shift ends.
+
+2
+00:00:03,800 --> 00:00:06,200
+What does the next engineer need to know?
+
+3
+00:00:06,200 --> 00:00:08,700
+AfterShift keeps the evidence together.
+
+4
+00:00:08,700 --> 00:00:10,600
+Listen to a sample update.
+
+5
+00:00:10,600 --> 00:00:13,100
+“We restarted the servers and rolled back the release.”
+
+6
+00:00:13,100 --> 00:00:15,000
+“Neither helped.”
+
+7
+00:00:15,000 --> 00:00:17,800
+Then follow it from a rough note to a handoff.
+
+8
+00:00:17,800 --> 00:00:21,500
+Your restart and rollback both failed.
+
+9
+00:00:21,500 --> 00:00:25,700
+The brief tells Sam what to check next.
+
+10
+00:00:25,700 --> 00:00:29,600
+In the practice lab, you can try that decision yourself.
+
+11
+00:00:29,600 --> 00:00:32,600
+Pick an answer and get feedback
+
+12
+00:00:32,600 --> 00:00:35,800
+without changing any real incidents.
+
+13
+00:00:35,800 --> 00:00:40,000
+Create a workspace, or sign in to an existing one.
+
+14
+00:00:40,000 --> 00:00:44,000
+Owners can invite a teammate with a single-use code.
+
+15
+00:00:44,000 --> 00:00:48,200
+For this walkthrough, we’ll use the private demo.
+
+16
+00:00:48,200 --> 00:00:51,400
+Search by service, filter by severity,
+
+17
+00:00:51,400 --> 00:00:54,800
+and select an event to read its evidence.
+
+18
+00:00:54,800 --> 00:00:58,200
+When you log an update, type your findings
+
+19
+00:00:58,200 --> 00:01:01,100
+or dictate them in a supported browser.
+
+20
+00:01:01,100 --> 00:01:03,400
+Review the text before saving.
+
+21
+00:01:03,400 --> 00:01:06,600
+Watch what happens when I try another restart.
+
+22
+00:01:06,600 --> 00:01:09,000
+AfterShift flags the earlier failure,
+
+23
+00:01:09,000 --> 00:01:13,800
+so I can reconsider before recording a retry.
+
+24
+00:01:13,800 --> 00:01:16,900
+The shift agent points to a similar incident.
+
+25
+00:01:16,900 --> 00:01:19,000
+This demo uses local history.
+
+26
+00:01:19,000 --> 00:01:22,500
+The earlier fix is a clue, not a diagnosis.
+
+27
+00:01:22,500 --> 00:01:25,000
+Now I can transfer ownership to Sam,
+
+28
+00:01:25,000 --> 00:01:27,300
+include the next check,
+
+29
+00:01:27,300 --> 00:01:30,800
+and export a brief with the full timeline.
+
